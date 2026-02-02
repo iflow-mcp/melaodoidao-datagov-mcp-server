@@ -1,12 +1,12 @@
 {
-  "name": "@melaodoidao/datagov-mcp-server",
+  "name": "@iflow-mcp/melaodoidao_datagov-mcp-server",
   "version": "0.1.0",
   "description": "An MCP server for accessing data from Data.gov, providing tools and resources for interacting with government datasets.",
   "private": false,
   "type": "module",
   "main": "./build/index.js",
   "bin": {
-    "datagov-mcp-server": "build/index.js"
+    "iflow-mcp-melaodoidao-datagov-mcp-server": "build/index.js"
   },
   "files": [
     "build"
